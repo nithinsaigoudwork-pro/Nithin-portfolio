@@ -1,0 +1,6 @@
+{
+  "name": "Mainframe",
+  "description": "Mainframe is a creative agency pairing design, engineering, and adaptive interfaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
